@@ -396,6 +396,7 @@ Monitor and improve
 </p>
 
 * Android app in Java that passes messages from phone to phone over Bluetooth LE ([Red de Manos](https://github.com/AleReyes77/red-de-manos), prototype)
+* Android app in Flutter and Kotlin for encrypted messaging with no internet, over Bluetooth LE, Wi-Fi and LoRa radio ([Synchronichat](https://github.com/AleReyes77/synchronichat), prototype)
 * Hand, body and face tracking on the device with MediaPipe, replayed by a 3D avatar
 
 ---
