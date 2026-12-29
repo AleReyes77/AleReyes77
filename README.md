@@ -36,6 +36,18 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
+  <a href="https://www.youtube.com/@AlejandroReyes-xd2wm">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+
+  <a href="https://www.instagram.com/websystemsagency/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+
+  <a href="https://www.facebook.com/profile.php?id=61596093020923">
+    <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+
   <a href="https://codepen.io/jmoubwkz-the-lessful">
     <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" />
   </a>
@@ -46,6 +58,10 @@
 
   <a href="mailto:alejandroreyeserror404@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
+  <a href="https://alereyes77.github.io/">
+    <img src="https://img.shields.io/badge/All_my_links-7C5CFF?style=for-the-badge" alt="All my links" />
   </a>
 
   <!-- Uncomment and add your profile URL:
@@ -121,6 +137,9 @@ Monitor and improve
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
 <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+<img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL" />
+<img src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=gsap&logoColor=black" alt="GSAP" />
 
 </p>
 
@@ -130,6 +149,7 @@ Monitor and improve
 * Responsive, accessible UIs (WCAG basics, semantic HTML)
 * State and data fetching (TanStack Query, Redux Toolkit)
 * Performance: Core Web Vitals, code splitting, image optimization
+* 3D and scroll-driven interfaces with Three.js, GLSL shaders and GSAP ([Tálamo Wear](https://github.com/AleReyes77/talamo-wear), [Hotel Hondo](https://github.com/AleReyes77/hotel-hondo))
 
 ---
 
@@ -155,6 +175,8 @@ Monitor and improve
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
 <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socket.io&logoColor=white" />
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify" />
 
 </p>
 
@@ -164,6 +186,8 @@ Monitor and improve
 * Authentication & authorization (sessions, JWT, OAuth 2.0, RBAC)
 * Background jobs, file uploads and email
 * Payment and third-party API integrations
+* Rust services with Axum, Tokio and SQLx ([Tálamo Wear](https://github.com/AleReyes77/talamo-wear), [Brasas Nulas](https://github.com/AleReyes77/brasas-nulas))
+* Live updates with Server-Sent Events ([Brasas Nulas](https://github.com/AleReyes77/brasas-nulas))
 
 ---
 
@@ -227,12 +251,14 @@ Monitor and improve
 <img src="https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
 <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" />
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Hypothesis-4B8BBE?style=for-the-badge&logo=hypothesis&logoColor=white" alt="Hypothesis" />
 
 </p>
 
 * Unit and integration tests for business logic and APIs
 * End-to-end tests for critical user flows
 * Linting, formatting and tests running in CI on every push
+* Property-based testing and model checking with Hypothesis, fast-check and Z3 ([PHANTOM STATE](https://github.com/AleReyes77/phantom-state))
 * Code reviews and incremental refactoring
 
 ---
@@ -246,6 +272,9 @@ Monitor and improve
 <img src="https://img.shields.io/badge/OAuth_2.0-3C70A3?style=for-the-badge" />
 <img src="https://img.shields.io/badge/RBAC-FF6B6B?style=for-the-badge" />
 <img src="https://img.shields.io/badge/CORS-FF6C37?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CodeQL-24292F?style=for-the-badge" alt="CodeQL" />
+<img src="https://img.shields.io/badge/Dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white" alt="Dependabot" />
+<img src="https://img.shields.io/badge/SBOM-2C3E50?style=for-the-badge" alt="SBOM" />
 
 </p>
 
@@ -255,6 +284,10 @@ Monitor and improve
 * Secure authentication, password hashing (Argon2 / bcrypt) and sessions
 * Input validation, rate limiting, secure headers (CSP, HSTS) and CORS
 * Secrets management and dependency scanning (Dependabot, npm audit)
+* Strict Content Security Policy with Trusted Types ([AcustikDent](https://github.com/AleReyes77/AcustikDent))
+* Encrypting customer contact data at rest ([Granja Habibi](https://github.com/AleReyes77/granja-habibi-web))
+* Supply chain: pinned GitHub Actions, CodeQL, SBOMs and signed build provenance
+* Tools that study how defenses fail ([PHANTOM STATE](https://github.com/AleReyes77/phantom-state), [NULL VECTOR](https://github.com/AleReyes77/null-vector), [Adversary Memory Lab](https://github.com/AleReyes77/adversary-memory-lab))
 
 ---
 
@@ -306,6 +339,7 @@ Monitor and improve
 * **Frontend:** Core Web Vitals, lazy loading, image optimization, bundle size
 * **Backend:** query optimization, indexing, caching, async processing
 * **Approach:** measure first, then optimize the actual bottleneck
+* **Tooling:** I built [Web Performance Autopsy](https://github.com/AleReyes77/web-performance-autopsy), which explains why a page is slow and ranks the causes by evidence
 
 ---
 
@@ -332,6 +366,7 @@ Monitor and improve
 <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
 <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" />
+<img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy" />
 
 </p>
 
@@ -341,6 +376,40 @@ Monitor and improve
 * CI/CD pipelines with GitHub Actions (lint, test, build, deploy)
 * Linux VPS setup, Nginx reverse proxy and SSL
 * Deploying to cloud providers and managing environments
+
+---
+
+# 📱 Mobile & Device APIs
+
+### 🔹 Familiar
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android" />
+<img src="https://img.shields.io/badge/Bluetooth_LE-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white" alt="Bluetooth LE" />
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white" alt="MediaPipe" />
+
+</p>
+
+* Android app in Java that passes messages from phone to phone over Bluetooth LE ([Red de Manos](https://github.com/AleReyes77/red-de-manos), prototype)
+* Hand, body and face tracking on the device with MediaPipe, replayed by a 3D avatar
+
+---
+
+# ⛓️ Web3
+
+### 🔹 Familiar
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
+<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum" />
+<img src="https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=for-the-badge&logo=openzeppelin&logoColor=white" alt="OpenZeppelin" />
+
+</p>
+
+* Smart contracts in Solidity with OpenZeppelin, tested with Hardhat ([KriptoNodo](https://github.com/AleReyes77/kriptonodo), demo with test money)
+* Escrow, pay-per-second and zero-knowledge reputation with Semaphore
 
 ---
 
@@ -376,11 +445,46 @@ Monitor and improve
 | Project | Description | Stack |
 | ------- | ----------- | ----- |
 | [ClientHub](https://github.com/AleReyes77/clienthub) | Client portal for freelancers and agencies: organizations with role-based access, invitations, projects and tasks, with each client isolated to their own work. Includes a STRIDE threat model, ADRs and integration tests for auth, CSRF and IDOR. | Next.js · Express · TypeScript · PostgreSQL · Prisma · GitHub Actions |
+| [The Missing Layer](https://github.com/AleReyes77/missing-layer) | Finds what a system should have and was never built: missing responses, compensations, checks and owners. You describe the system and it generates the failure scenarios. | TypeScript · Node.js · CLI |
+| [Web Performance Autopsy](https://github.com/AleReyes77/web-performance-autopsy) | Finds out why a web page is slow and explains the real cause, ranked by evidence. | TypeScript · Node.js · CLI |
+| [PHANTOM STATE](https://github.com/AleReyes77/phantom-state) | Model checker for access control. Explores every state a system can reach and reports the ones that break a security rule. | Python · Z3 · Hypothesis · FastAPI · TypeScript |
+| [Red de Manos](https://github.com/AleReyes77/red-de-manos) | Sign language messages and calls with no internet: the motion travels from phone to phone, not the video. Prototype. | JavaScript · Java (Android) · Bluetooth LE · MediaPipe |
+| [KriptoNodo](https://github.com/AleReyes77/kriptonodo) | Web3 system for escrow, offline payments, pay-per-second and anonymous reputation. Demo with test money. | Solidity · TypeScript · React · Hono |
+| [Tálamo Wear](https://github.com/AleReyes77/talamo-wear) | Demo clothing store with live stock, checkout, appointments and a staff panel, on a page that behaves like fabric. | Rust · Axum · SQLite · Redis · Three.js |
+| [Adaptive Interface Engine](https://github.com/AleReyes77/adaptive-interface-engine) | Adapts an interface to how each person uses it, with rules you can read and no personal profiling. [Live demo](https://adaptive-interface-engine.vercel.app). | Next.js · React · TypeScript |
 
 <!-- Add more projects as they are ready (3–4 strong projects are better than 10 small ones):
 | [Project name](https://github.com/AleReyes77/REPO) | What it does and what problem it solves | Django · Docker · GitHub Actions |
 | [CTF Writeups](https://github.com/AleReyes77/REPO) | Solutions and notes from labs and CTF machines | Kali Linux · Burp Suite · Nmap |
 -->
+
+---
+
+# 🆕 Latest Projects & Videos
+
+> These two lists update themselves every day.
+
+### 💻 Projects
+
+<!-- projects:start -->
+| Project | Main language | Created |
+| ------- | ------------- | ------- |
+| [kriptonodo](https://github.com/AleReyes77/kriptonodo) | TypeScript | Dec 29, 2026 |
+| [talamo-wear](https://github.com/AleReyes77/talamo-wear) | Rust | Dec 28, 2026 |
+| [AcustikDent](https://github.com/AleReyes77/AcustikDent) | Python | Dec 28, 2026 |
+| [brasas-nulas](https://github.com/AleReyes77/brasas-nulas) | Rust | Dec 27, 2026 |
+| [la-casa-del-mattarello](https://github.com/AleReyes77/la-casa-del-mattarello) | TypeScript | Dec 24, 2026 |
+<!-- projects:end -->
+
+### 🎬 Videos (in Spanish)
+
+<!-- videos:start -->
+* [Claude Code Web Premium](https://www.youtube.com/watch?v=X9moWy6nsUI)
+* [Claude Code + WSL 2 + Ubuntu](https://www.youtube.com/watch?v=HRLDOlHV19s)
+* [Vs Code Desde Cero](https://www.youtube.com/watch?v=k3L15n2JjSU)
+* [Powershell Comandos y Scripts](https://www.youtube.com/watch?v=94Y-25HiMlE)
+* [Hablemos de IA vs Programadores](https://www.youtube.com/watch?v=JzXOV__v-dY)
+<!-- videos:end -->
 
 ---
 
@@ -487,15 +591,15 @@ How easy will it be to change later?
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AleReyes77&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
+<img src="https://raw.githubusercontent.com/AleReyes77/AleReyes77/output/stats.svg" alt="GitHub statistics" width="49%" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AleReyes77&theme=tokyonight&hide_border=true" width="49%" />
+<img src="https://raw.githubusercontent.com/AleReyes77/AleReyes77/output/streak.svg" alt="Contribution streak" width="49%" />
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AleReyes77&layout=compact&theme=tokyonight&hide_border=true" width="42%" />
+<img src="https://raw.githubusercontent.com/AleReyes77/AleReyes77/output/languages.svg" alt="Most used languages" width="49%" />
 
 </p>
 
@@ -505,7 +609,7 @@ How easy will it be to change later?
 
 <p align="center">
 
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/AleReyes77/AleReyes77/output/snake.svg" alt="GitHub Contribution Snake" />
 
 </p>
 

@@ -1,0 +1,84 @@
+name: Profile
+# Redraws the statistics, the snake and the lists in README.md once a day.
+# The images live in the "output" branch, which is rewritten on every run.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-${{ github.ref }}
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - name: Test
+        run: node --test scripts/profile.test.mjs
+      - name: Draw the cards and refresh the lists
+        run: |
+          mkdir out
+          git rev-parse HEAD:README.md > out/README.sha
+          node scripts/profile.mjs
+          cp README.md out/
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: AleReyes77
+          outputs: dist/snake.svg?color_snake=#38bdae&color_dots=#2a2e42,#2f4a7d,#3f6bb5,#5a8ae0,#8db4ff
+      - run: mv dist out/dist
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: profile
+          path: out
+          retention-days: 7
+
+  # Kept apart so the code that draws never holds a token that can write.
+  publish:
+    needs: draw
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: profile
+          path: out
+      - name: Publish the images
+        run: |
+          cd out/dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Update profile images"
+          gh auth setup-git
+          git push --force "https://github.com/$GITHUB_REPOSITORY.git" output
+      # Goes through the API so GitHub signs the commit. If README.md was edited
+      # meanwhile, the old sha makes this fail instead of overwriting the edit.
+      - name: Save the lists in README.md
+        run: |
+          old=$(cat out/README.sha)
+          if [ "$(git hash-object --no-filters out/README.md)" = "$old" ]; then echo "Nothing new"; exit 0; fi
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/README.md" \
+            -f message="Update latest projects and videos" -f branch=main \
+            -f sha="$old" -f content="$(base64 -w0 out/README.md)" --jq .commit.sha
+      # GitHub turns off scheduled workflows after 60 days without activity in the repository.
+      - name: Keep the schedule on
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/profile.yml/enable"
