@@ -475,11 +475,11 @@ Monitor and improve
 <!-- projects:start -->
 | Project | Main language | Created |
 | ------- | ------------- | ------- |
+| [ark-secure-core](https://github.com/AleReyes77/ark-secure-core) | Python | Dec 29, 2026 |
+| [sequence-hunter](https://github.com/AleReyes77/sequence-hunter) | Python | Dec 29, 2026 |
+| [synchronichat](https://github.com/AleReyes77/synchronichat) | Dart | Dec 29, 2026 |
 | [kriptonodo](https://github.com/AleReyes77/kriptonodo) | TypeScript | Dec 29, 2026 |
 | [talamo-wear](https://github.com/AleReyes77/talamo-wear) | Rust | Dec 28, 2026 |
-| [AcustikDent](https://github.com/AleReyes77/AcustikDent) | Python | Dec 28, 2026 |
-| [brasas-nulas](https://github.com/AleReyes77/brasas-nulas) | Rust | Dec 27, 2026 |
-| [la-casa-del-mattarello](https://github.com/AleReyes77/la-casa-del-mattarello) | TypeScript | Dec 24, 2026 |
 <!-- projects:end -->
 
 ### 🎬 Videos (in Spanish)
