@@ -487,9 +487,9 @@ Monitor and improve
 <!-- videos:start -->
 * [Sitio web en Rust ⚙️🦀 increible la velocidad del sitio web #rust #website #claude #claudecode #ia](https://www.youtube.com/watch?v=CMIy3NsnqR0)
 * [Sitio web en Rust ⚙️🦀 increible la velocidad del sitio web. #rust #website #claude #claudecode #ia](https://www.youtube.com/watch?v=9ktRi-wrOsM)
-* [Mi próximo sitio web lo migrare a Rust ⚙️🦀 todavía le falta mas correcciones #claudecode  #ia](https://www.youtube.com/watch?v=oZKd-vXAlCQ)
-* [Sitio web Jeniffer Photography 📸 📷 #coding #programming #claudecode #photography #ia #vscode #viral](https://www.youtube.com/watch?v=5ES_iOXnW_M)
 * [Sitio web para cliente de California 🇺🇲 #website ##site #claudecode #code #vscode #ia](https://www.youtube.com/watch?v=qqoTx7faA1k)
+* [Claude Code Web Premium](https://www.youtube.com/watch?v=X9moWy6nsUI)
+* [Claude Code + WSL 2 + Ubuntu](https://www.youtube.com/watch?v=HRLDOlHV19s)
 <!-- videos:end -->
 
 ---
