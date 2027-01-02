@@ -1,0 +1,52 @@
+{
+  "projects": [
+    {
+      "name": "ark-secure-core",
+      "url": "https://github.com/AleReyes77/ark-secure-core",
+      "language": "Python"
+    },
+    {
+      "name": "sequence-hunter",
+      "url": "https://github.com/AleReyes77/sequence-hunter",
+      "language": "Python"
+    },
+    {
+      "name": "synchronichat",
+      "url": "https://github.com/AleReyes77/synchronichat",
+      "language": "Dart"
+    },
+    {
+      "name": "kriptonodo",
+      "url": "https://github.com/AleReyes77/kriptonodo",
+      "language": "TypeScript"
+    },
+    {
+      "name": "talamo-wear",
+      "url": "https://github.com/AleReyes77/talamo-wear",
+      "language": "Rust"
+    }
+  ],
+  "projectCount": 27,
+  "videos": [
+    {
+      "id": "CMIy3NsnqR0",
+      "title": "Sitio web en Rust ⚙️🦀 increible la velocidad del sitio web #rust #website #claude #claudecode #ia"
+    },
+    {
+      "id": "9ktRi-wrOsM",
+      "title": "Sitio web en Rust ⚙️🦀 increible la velocidad del sitio web. #rust #website #claude #claudecode #ia"
+    },
+    {
+      "id": "qqoTx7faA1k",
+      "title": "Sitio web para cliente de California 🇺🇲 #website ##site #claudecode #code #vscode #ia"
+    },
+    {
+      "id": "X9moWy6nsUI",
+      "title": "Claude Code Web Premium"
+    },
+    {
+      "id": "HRLDOlHV19s",
+      "title": "Claude Code + WSL 2 + Ubuntu"
+    }
+  ]
+}

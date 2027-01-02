@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Contribution streak</title>
+<desc id="d">299 contributions since Nov 11, 2022. Current streak: 0 days. Longest streak: 6 days.</desc>
+<rect width="495" height="195" rx="6" fill="#1a1b27"/>
+<text x="83" y="88" font-size="30" font-weight="700" text-anchor="middle" fill="#70a5fd">299</text>
+<text x="83" y="118" font-size="14" text-anchor="middle" fill="#c0caf5">Total contributions</text>
+<text x="83" y="140" font-size="10.5" text-anchor="middle" fill="#9aa5ce">Since Nov 11, 2022</text>
+<line x1="165" y1="50" x2="165" y2="150" stroke="#2a2e42" stroke-width="1"/>
+<text x="247" y="88" font-size="30" font-weight="700" text-anchor="middle" fill="#38bdae">0</text>
+<text x="247" y="118" font-size="14" text-anchor="middle" fill="#c0caf5">Current streak (days)</text>
+<text x="247" y="140" font-size="10.5" text-anchor="middle" fill="#9aa5ce">No active streak</text>
+<line x1="330" y1="50" x2="330" y2="150" stroke="#2a2e42" stroke-width="1"/>
+<text x="412" y="88" font-size="30" font-weight="700" text-anchor="middle" fill="#70a5fd">6</text>
+<text x="412" y="118" font-size="14" text-anchor="middle" fill="#c0caf5">Longest streak (days)</text>
+<text x="412" y="140" font-size="10.5" text-anchor="middle" fill="#9aa5ce">Nov 21, 2026 – Nov 26, 2026</text>
+</svg>
